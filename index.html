@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+</head>
+<style>
+    * {
+        padding: 0px;
+        margin: 0px;
+
+    }
+
+    .header {
+        background-color: #cdcdce;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        line-height: 1px;
+        position: sticky;
+        top: 0px;
+
+    }
+
+    .logo {
+
+        font-size: large;
+
+    }
+
+    .menu {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        list-style: none;
+
+    }
+
+    .button {
+        display: flex;
+        gap: 15px;
+        background: none;
+        justify-content: end;
+        padding-right: 10px;
+
+
+    }
+
+    .bt1 {
+        background-color: transparent;
+        border-color: transparent;
+        font-size: 16px;
+    }
+
+    .bt2 {
+        background-color: #e3921f;
+        color: white;
+        border-radius: 5px;
+        border-color: transparent;
+        text-align: center;
+        font-size: 15px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 7px;
+        padding-bottom: 7px;
+    }
+
+    /* .bckimj{
+        display: grid;
+        justify-items: stretch;
+    } */
+    .back {
+        background-image: url(./Assets/hero-mansion-S9Jdfbbl.jpg);
+        /* background-repeat: no-repeat; */
+        height: 91vh;
+        flex-direction: column;
+        background-position: center;
+        background-size: cover;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+
+    }
+
+    .block1 {
+        justify-items: center;
+
+
+        h3 {
+            color: #e3921f;
+            font-size: 16px;
+            font-family: sans-serif;
+
+
+        }
+
+        h1 {
+            color: white;
+            justify-content: center;
+            font-size: 72px;
+            font-family: serif;
+        }
+
+        .head2 {
+            color: #e3921f;
+            font-size: 72px;
+            font-family: serif;
+        }
+
+        p {
+            color: #ffffffcc;
+            font-size: 20px;
+            text-align: center;
+            font-family: sans-serif;
+            font-weight: 400;
+            line-height: 20px;
+            font-size: 20;
+        }
+
+    }
+
+    .data {
+        background-color: white;
+        border: 10px;
+        border-radius: 10px;
+        font-family: sans-serif;
+        font-size: 15px;
+        display: flex;
+        gap: 40px;
+        justify-content: space-around;
+        height: 100px;
+        width: 800px;
+        align-items: center;
+
+
+        .bt3 {
+
+            color: white;
+            background-color: #e3921f;
+            border-color: transparent;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            border-radius: 10px;
+        }
+    }
+
+    .facilities {
+        background-color: transparent;
+        color: white;
+        display: flex;
+        justify-items: center;
+        justify-content: space-evenly;
+        gap: 145px;
+        align-items: flex-end;
+        text-align: center;
+        height: 100px;
+
+        h2 {
+            font-size: 36px;
+
+            font-family: serif;
+        }
+
+        p {
+            color: #ffffffcc;
+            font-family: sans-serif;
+            font-size: 14px;
+        }
+    }
+
+    .page2 {
+        background-color: #f6f7f8;
+        padding-top: 70px;
+        padding-right: 20px;
+        padding-left: 20px;
+        padding-bottom: 90px;
+
+
+        h4 {
+            color: #e3921f;
+            font-size: 14px;
+        }
+
+        h1 {
+            color: black;
+            font-family: serif;
+            font-size: 48px;
+            text-align: justify;
+        }
+    }
+
+    .skills {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 40px;
+
+
+        .bt4 {
+            background-color: transparent;
+            font-size: 14px;
+            border-color: lightgrey;
+            padding: 5px;
+        }
+    }
+
+    .feat1 {
+
+        display: flex;
+        justify-content: space-between;
+        /* padding-top: 50px; */
+
+
+        img {
+            width: 350px;
+        }
+
+    }
+
+
+    .feat2 {
+        border-radius: 25px;
+        list-style: none;
+        background-color: white;
+        transition: 0.5s;
+        /* justify-items: center; */
+
+
+        h3 {
+            color: #e3921f;
+            font-size: 20px;
+        }
+
+        .head4 {
+            color: black;
+            font-size: 20px;
+        }
+    }
+
+    .feat2:hover {
+        transform: scale(1.1);
+    }
+
+    .data2 {
+        display: flex;
+        gap: 30px;
+
+        /* justify-content: space-around; */
+    }
+
+    .data3 {
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-bottom: 20px;
+        padding-right: 20px;
+    }
+
+    .page3 {
+        background-color: #f2f3f5;
+        padding-top: 50px;
+
+    }
+
+    .service {
+        justify-items: center;
+
+        h3 {
+            color: #e3921f;
+        }
+
+        p {
+            color: #5c6370;
+            font-size: 20px;
+            font-family: sans-serif;
+        }
+    }
+
+    .ser {
+        display: flex;
+        padding-top: 60px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 70px;
+        justify-content: space-between;
+
+    }
+
+    .ser1 {
+        border: 10px;
+        background-color: white;
+        padding: 30px;
+        padding-top: 70px;
+        padding-bottom: 40px;
+        border-radius: 20px;
+        font-family: sans-serif;
+        font-size: 15px;
+    }
+
+    .page4 {
+        background-color: #14181f;
+        padding-top: 50px;
+
+        h4 {
+            color: #e3921f;
+            font-size: 15px;
+            font-family: sans-serif;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: white;
+        }
+
+        .phead {
+            font-size: 20px;
+        }
+    }
+
+    .journey {
+        justify-items: center;
+        color: #cdcdce;
+    }
+
+    .bt5 {
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        gap: 10px;
+
+        .bt6 {
+            background-color: #e3921f;
+            color: white;
+            border: none;
+            padding: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+            border-radius: 5px;
+
+        }
+
+        .bt7 {
+            padding: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+            border-radius: 5px;
+            border: none;
+            background-color: #cdcdce;
+        }
+
+    }
+
+    .footer {
+        color: #f2f3f5;
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 90px;
+        padding-bottom: 30px;
+        transition: 0.3;
+
+        li {
+            color: #969ea0;
+            padding-bottom: 10px;
+
+
+
+        }
+
+        p {
+            color: #969ea0;
+        }
+    }
+
+    .footer:hover li {
+        color: #e3921f;
+
+    }
+
+    .hline {
+        color: #20242b;
+        padding: 20px;
+    }
+
+    .final {
+        color: #969ea0;
+        padding: 20px;
+        display: flex;
+    }
+
+    .bt9 {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        padding-right: 20px;
+        border: none;
+        color: white;
+        background: transparent;
+    }
+
+    * {}
+</style>
+
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <h3>Prestage</h3>
+        </div>
+        <div class="menu">
+            <li>Properties</li>
+            <li>Services</li>
+            <li>About</li>
+            <li>Contect</li>
+        </div>
+        <div class="button">
+            <button class="bt1">+198757628</button>
+            <button class="bt2">Schedule a visit</button>
+        </div>
+    </div>
+    <div class="back">
+        <div class="block1">
+            <h3>LUXUARY REAL ESTATE</h3><br>
+            <h1>Find Your Dream</h1>
+            <h1 class="head2">Home Today</h1><br>
+            <p>Discover exceptional properties in the most sought-after location.Your <br>
+                journey to luxuary living starts here.</p><br><br>
+        </div>
+        <div class="data">
+
+            <div>
+                <p>location</p>
+                <input type="text" placeholder=" Enter city or area">
+            </div>
+            <div>
+                <p>property type</p>
+
+            </div>
+            <div>
+                <p>Price Range</p>
+            </div>
+            <div>
+                <button class="bt3">Search</button>
+            </div>
+        </div> <br>
+
+        <div class="facilities">
+            <div>
+                <h2>500+</h2>
+                <p> properties</p>
+            </div>
+            <div>
+                <h2> 1,200+</h2>
+                <p>Happy Client</p>
+            </div>
+            <div>
+                <h2>15+</h2>
+                <p> Years Experience</p>
+            </div>
+        </div>
+    </div>
+    <div class="page2">
+        <div>
+            <h4>OUR PORTFOLIO</h4>
+        </div>
+        <div class="skills">
+            <h1>Featured Properties</h1>
+            <button class="bt4">Veiw All Properties</button>
+        </div>
+        <div class="feat1">
+            <div class="feat2">
+                <img src="./Assets/portfilo/property-1-oY6vvR3j.jpg" alt="">
+                <div class="data3">
+                    <p>
+                    <h3> $8,500,000</h3>
+                    <h3 class="head4"> Mantattan Sky Penthouse</h3><br>
+                    Upper East Side,New York
+                    </p><br>
+
+                    <hr>
+                    <div class="data2">
+                        <li>4 Beds</li>
+                        <li>5 Baths</li>
+                        <li>6,200 sqft</li>
+                    </div>
+                </div>
+
+            </div>
+            <div class="feat2">
+                <img src="./Assets/portfilo/PF2/property-2-DdmXV-ls.jpg" alt="">
+                <div class="data3">
+                    <p>
+                    <h3> $12,750,000</h3>
+                    <h3 class="head4"> Mediterranean Coastal Vellas</h3><br>
+                    Malibu,Califonia
+                    </p><br>
+
+                    <hr>
+                    <div class="data2">
+                        <li>6 Beds</li>
+                        <li>5 Baths</li>
+                        <li>9,500sqft</li>
+                    </div>
+                </div>
+            </div>
+            <div class="feat2">
+                <img src="./Assets/portfilo/PF2/pf3/property-3-B5NbVmm2.jpg" alt="">
+                <div class="data3">
+                    <p>
+                    <h3>$4,000,000</h3>
+                    <h3 class="head4"> Urban Luxuary Townhouse</h3><br>
+                    Brooklyn,New York
+                    </p><br>
+
+                    <hr>
+                    <div class="data2">
+                        <li>3 Beds</li>
+                        <li>4 Baths</li>
+                        <li>38,00sqft</li>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page3">
+        <div class="service">
+            <h3>WHAT WE OFFER</h3><br>
+            <h1>OUR SERVICES</h1><br>
+            <p>
+                Comprehensive real state solution tailored to your unique needs and aspiration.
+            </p>
+        </div>
+        <div class="ser">
+            <div class="ser1">
+                <h3>Property Sales</h3><br>
+                Expert Guidance through the <br>
+                entire buying or selling process <br>
+                with personalized attention.
+            </div>
+            <div class="ser1">
+                <h3>Luxuary Rentals</h3><br>
+                <p>
+                    Curated selection of premium <br>
+                    rental properties for discerning <br>
+                    client seeking elegance
+                </p>
+            </div>
+            <div class="ser1">
+                <h3>Investment Advisory</h3><br>
+                <p>Strategic insights and market <br>
+                    analysis for smart real estae <br>
+                    investment decisions.
+                </p>
+            </div>
+            <div class="ser1">
+                <h3>Property Valuation</h3><br>
+                <p>
+                    Accurate market valuations <br>
+                    backed by Comprehensive <br>
+                    research and local expertise.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="page4">
+        <div class="journey">
+            <h4>START YOUR JOURNEY</h4>
+            <h1>Ready to Find Your Perfect Property?</h1><br>
+            <p class="phead">
+                Let your team guid you through the process of finding your dream home. <br>
+                Schedule a consultatiion today.
+            </p><br>
+        </div>
+        <div class="bt5">
+            <button class="bt6">Schedule consultatiion </button>
+            <button class="bt7">Browse Properties</button>
+        </div>
+
+        <div class="footer">
+            <div>
+                <h3>Prestige</h3><br>
+                <p>
+                    Your trusted partner in luxuary real <br>
+                    estate. Finding exceptional properties <br>
+                    for discerning client since 2008.
+                </p>
+            </div>
+            <div>
+                <h3>Quick Links</h3><br>
+                <ul style="list-style: none;">
+                    <li class="abc"></li>
+                    <li>Properties</li>
+                    <li>Services</li>
+                    <li>About US</li>
+                    <li>Contact</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Property Type</h3><br>
+                <li>Luxury Villas</li>
+                <li>Penthouses</li>
+                <li>Mansions</li>
+                <li>Townhouses</li>
+                <li>Waterfront Homes</li>
+            </div>
+            <div>
+                <h3>Contect Us</h3><br>
+                <li>123 luxury Avenue,Suit 500 <br>
+                    New York,NY 10001</li>
+                <li>+1(234)567-890</li>
+                <li>info@Prestige</li>
+            </div>
+        </div>
+        <div class="hline">
+            <hr>
+        </div>
+        <div class="final">
+            <p>
+                2004 Prestage Real Esatate.All rights reserved.
+            </p>
+
+        </div>
+        <div class="bt9">
+            <button class="bt9">Privacy Policy</button>
+            <button class="bt9">Terms of Services</button>
+        </div>
+
+
+
+
+    </div>
+
+</body>
+
+</html>
